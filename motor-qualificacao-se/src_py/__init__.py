@@ -1,0 +1,1 @@
+"""Motor de qualificação de ativos de subestação (Condição e Saúde)."""
